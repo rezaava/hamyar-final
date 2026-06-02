@@ -1,0 +1,2408 @@
+﻿.webUserText {
+    font-family: tahoma;
+    font-size: 8pt;
+    font-style: normal;
+    color: #000000;
+}
+
+.webUserRadioButton {
+    font-family: tahoma;
+    font-size: 8pt;
+    font-style: normal;
+    color: #000000;
+}
+
+.smallText {
+    font-family: tahoma;
+    font-size: 7pt;
+    font-style: normal;
+    color: #000000;
+}
+
+.WebUserLabel {
+    font-family: tahoma;
+    font-size: 12px;
+    font-style: normal;
+    color: #000000;
+}
+
+.webUsertable {
+    font-family: tahoma;
+    font-size: 11px;
+    color: #000000;
+
+}
+
+.webUserTextBox {
+    border: 1px solid #BBBBBB;
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #000000;
+    font-style: normal;
+}
+
+.webUserTextBox:hover {
+    border: 1px solid #BBBBBB;
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #000000;
+    font-style: normal;
+}
+
+.webTabD {
+    border: thin none #000000;
+    font-family: tahoma;
+    font-size: 12px;
+    color: #FFFFFF;
+    background-image: url('../image/tabBtn.jpg');
+}
+
+.webTabD:hover {
+    border: thin none #000000;
+    font-family: tahoma;
+    font-size: 12px;
+    color: #000000;
+    background-image: url('../image/tabbtnMyOver.jpg');
+}
+
+.webS {
+    border: thin none #000000;
+    font-family: tahoma;
+    font-size: 12px;
+    color: #FFFFFF;
+    background-image: url('../image/tabbtnOver.jpg');
+}
+
+
+.webUserErrorText {
+    font-family: tahoma;
+    font-size: 12px;
+    color: #C60000;
+}
+
+.webUserEmptyAlarm {
+    font-family: tahoma;
+    font-size: 12px;
+    color: #C60000;
+}
+
+.webUserTableWithBorder {
+
+
+    font-family: tahoma;
+    font-size: 12px;
+    color: #000000;
+}
+
+.webUserTitleText {
+    font-family: tahoma;
+    font-size: 12px;
+    color: #000000;
+    font-style: normal;
+    font-weight: bold;
+}
+
+.webUserTitleRows {
+    background-position: right bottom;
+    font-family: tahoma;
+    font-size: 12px;
+    color: #000000;
+    font-style: italic;
+    font-weight: bolder;
+    height: 28px;
+    padding-right: 10px;
+    background-repeat: no-repeat;
+    background-image: url('back.png');
+}
+
+.close {
+    BACKGROUND-IMAGE: url('../image/UserPanel/close22.png');
+    BACKGROUND-REPEAT: no-repeat;
+    WIDTH: 21px;
+    HEIGHT: 21px;
+    BACKGROUND-POSITION: center center;
+}
+
+.close:Hover {
+    BACKGROUND-IMAGE: url('../image/UserPanel/closeH.png');
+}
+
+.webUserTextBox {
+    border: 1px solid #CCCCCC;
+    font-family: tahoma;
+    font-size: 13px;
+    color: #000000;
+    font-style: normal;
+}
+
+.webUserTextBox:hover {
+    border: 1px solid #999999;
+    font-family: tahoma;
+    font-size: 13px;
+    color: #000000;
+    font-style: normal;
+}
+
+.webUserTextBox:focus {
+    border: 1px solid #0066FF;
+    font-family: tahoma;
+    font-size: 13px;
+    color: #000000;
+    font-style: normal;
+}
+
+
+.webUserMessageBox {
+    font-family: tahoma;
+    font-size: 12px;
+    color: #009933;
+    font-style: normal;
+    font-weight: bold;
+    height: 9px;
+    line-height: 10px;
+}
+
+.webUserMessageBoxIcon {
+    background-image: url('../image/check.png');
+}
+
+.webUserEmptyListText {
+    font-family: tahoma;
+    font-size: 12px;
+    color: #000000;
+}
+
+.WebUserGridViewHeader {
+    font-family: tahoma;
+    color: #000000;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.WebUserGridViewRowStyle {
+    font-family: tahoma;
+    line-height: 20px;
+    font-size: 12px;
+    text-align: center;
+    color: #000000;
+    background-color: #FFFFFF;
+}
+
+.WebUserGridViewRowStyle:hover {
+    font-family: tahoma;
+    color: #000000;
+    line-height: 20px;
+    background-color: #F0F0F0;
+    text-align: center;
+}
+
+.WebUserGridViewAlterRowStyle {
+    font-family: tahoma;
+    color: #000000;
+    background-color: #F8F8F8;
+    line-height: 20px;
+    text-align: center;
+    font-size: 12px;
+}
+
+
+.WebUserDropDownList {
+    font-family: tahoma;
+    color: #000000;
+
+    font-size: 8pt;
+
+}
+
+.dropDown {
+    font-family: tahoma;
+    color: #000000;
+
+    font-size: 8pt;
+
+}
+
+
+
+
+
+
+.WebUserGridViewAlterRowStyle:hover {
+    font-family: tahoma;
+    color: #000000;
+    line-height: 20px;
+    background-color: #F0F0F0;
+    text-align: center;
+}
+
+.webImg {
+    border: thin none #000000;
+    font-family: tahoma;
+    font-size: 12px;
+    color: #FFFFFF;
+    background-image: url('../image/images6666.png');
+}
+
+.webImg:hover {
+    border: thin none #000000;
+    font-family: tahoma;
+    font-size: 12px;
+    color: #FFFFFF;
+    background-image: url('../image/images77.png');
+}
+
+.userPanel_activeService {
+    TEXT-ALIGN: center;
+    FONT-FAMILY: tahoma;
+    FONT-STYLE: normal;
+    VERTICAL-ALIGN: top;
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-COLOR: #F2FFF2;
+    COLOR: #000000;
+}
+
+.userPanel_header: {
+    background-image: url('../image/newsTab.jpg');
+    text-align: center;
+    font-family: tahoma;
+    font-style: normal;
+    height: 45px;
+    vertical-align: top;
+    background-repeat: no-repeat;
+    background-repeat: no-repeat;
+}
+
+.#templeteDiv {
+    display: none;
+    height: 200px;
+}
+
+.gridRollBack {
+    color: #FF0000;
+    font-weight: bold;
+    height: 35px;
+}
+
+.gridSendPrice {
+    color: #003300;
+    font-weight: bold;
+}
+
+.gridTotal {
+    color: #552B00;
+    font-weight: bold;
+}
+
+.gridGroup {
+    color: #274E9E;
+    font-weight: bold;
+}
+
+.gridTS {
+    color: #003300;
+}
+
+.gridRTS {
+    color: #FF0000;
+}
+
+#categorydiv1 {
+    width: 17%;
+    position: relative;
+    float: right;
+}
+
+#categorydiv2 {
+    float: left;
+    position: relative;
+    width: 83%;
+    display: none;
+}
+
+#dCatAdd {
+    position: relative;
+    display: none;
+    right: 1px;
+    width: 150px;
+
+}
+
+#dCatLists {
+    float: right;
+    position: relative;
+    width: 65%;
+}
+
+#dSmsList {
+    float: right;
+    position: relative;
+    width: 65%;
+
+}
+
+#dTitleAdd {
+    position: relative;
+    float: right;
+    width: 25%;
+
+}
+
+#dTex {
+    position: relative;
+    float: right;
+}
+
+#dBtn {
+    display: none;
+}
+
+
+.addCategoryLink {
+    font-family: tahoma;
+    font-size: 10px;
+    color: #FFFFFF;
+}
+
+
+.addCategoryLink:hover {
+    font-family: tahoma;
+    font-size: 10px;
+    color: #FFFFCC;
+}
+
+#catetoryList {
+    border: 1px solid #000000;
+    -moz-border-radius: 5px;
+    background-color: #F9F9F9;
+    height: 400px;
+}
+
+.newsLink {
+    font-family: tahoma;
+    font-size: 12px;
+    color: #CCCCCC;
+    text-decoration: none;
+}
+
+.newsLink:hover {
+    font-family: tahoma;
+    font-size: 12px;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.down {
+    font-family: tahoma;
+    font-size: 11px;
+    color: #000000;
+    text-decoration: none;
+}
+
+.down:hover {
+    font-family: tahoma;
+    font-size: 11px;
+    color: #800000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.otherLink {
+    color: #666666;
+    font-family: tahoma;
+    font-size: 10px;
+    text-decoration: none;
+}
+
+.otherLink:hover {
+    color: #800000;
+}
+
+.outerDiv {
+    min-width: 750px;
+    width: 100%;
+    font-family: tahoma;
+    font-size: 8pt;
+}
+
+.webUserTextBoxNewR,
+textarea {
+    BORDER: 1px solid #CCCCCC;
+    FONT-FAMILY: tahoma;
+    FONT-SIZE: 8pt;
+    COLOR: #000000;
+    FONT-STYLE: normal;
+}
+
+.webUserTextBoxNewR:hover,
+textarea:hover {
+    border: 1px solid #BBBBBB;
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #000000;
+    font-style: normal;
+
+}
+
+
+.webUserTextBoxNew,
+.tsms,
+textarea {
+    BORDER: 1px solid #CCCCCC;
+    FONT-FAMILY: tahoma;
+    FONT-SIZE: 8pt;
+    COLOR: #000000;
+    FONT-STYLE: normal;
+}
+
+.webUserTextBoxNew:hover,
+.tsms,
+textarea:hover {
+    border: 1px solid #BBBBBB;
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #000000;
+    font-style: normal;
+}
+
+.webUserTextBoxNew:focus,
+textarea:focus {
+    border: 1px solid #71AAFF;
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #000000;
+    font-style: normal;
+}
+
+.webUserButton:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/Mainbutton_hover.png');
+    cursor: pointer;
+}
+
+.webUserButton {
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-image: url('../images/projectIcon/webFormBody/button/Mainbutton.png');
+    border-style: none;
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #FFFFFF;
+    font-style: normal;
+    vertical-align: middle;
+    text-decoration: none;
+    text-align: center;
+    line-height: 25px;
+    display: inline-block;
+    height: 30px;
+    width: 100px;
+    background-color: transparent;
+
+}
+
+.BasicInside {
+    BACKGROUND-POSITION: center center;
+    WIDTH: 100%;
+    HEIGHT: 100%;
+    LINE-HEIGHT: 100%;
+    BACKGROUND-REPEAT: repeat;
+    POSITION: absolute;
+    Z-INDEX: 10;
+    TOP: 0px;
+    RIGHT: 0px;
+    BACKGROUND-IMAGE: url('../images/white_back.png');
+}
+
+.inside1 {
+    WIDTH: 169px;
+    HEIGHT: 40px;
+    POSITION: relative;
+    MARGIN-RIGHT: auto;
+    MARGIN-LEFT: auto;
+}
+
+
+.aLink {
+    display: inline-block;
+    border: 1px solid #C0C0C0;
+    font-family: tahoma;
+    font-size: 10px;
+    color: #666666;
+    font-style: normal;
+    height: 20px;
+    vertical-align: middle;
+    padding-top: 5px;
+    text-decoration: none;
+    text-align: center;
+    -moz-border-radius: 2px;
+    background-color: #F8F8F8;
+    display: inline-block;
+    width: 90px;
+
+}
+
+.aLink:hover {
+    display: inline-block;
+    border: 1px solid #999999;
+    font-family: tahoma;
+    font-size: 10px;
+    color: #000000;
+    font-style: normal;
+    height: 20px;
+    vertical-align: middle;
+    padding-top: 5px;
+    text-decoration: none;
+    text-align: center;
+    -moz-border-radius: 2px;
+    background-color: #F8F8F8;
+    cursor: pointer;
+}
+
+.popUp {
+    position: fixed;
+    background-image: url('../images/back_search.png');
+    background-repeat: repeat;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    top: 0px;
+    left: 0px;
+}
+
+.close {
+    font-family: tahoma;
+    font-size: 12px;
+    color: #666666;
+}
+
+.close:hover {
+    color: #800000;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.Account {
+    margin: 5px;
+    background-position: right top;
+    width: 250px;
+    height: auto;
+    background-image: url('../image/AccountTP.gif');
+    background-repeat: no-repeat;
+    line-height: 17px;
+    padding-top: 6px;
+    font-size: 8pt;
+    font-family: tahoma;
+}
+
+.Account:Hover {
+    cursor: pointer;
+}
+
+.Selection {
+    font-size: 8pt;
+    font-weight: normal;
+}
+
+.FormCnt {
+    padding: 25px;
+    background-color: #EFEFEF;
+    border: 1px solid #999999;
+    width: 500px;
+    height: 200px;
+}
+
+.Header {
+    height: 30px;
+    width: 100%;
+    font-family: tahoma;
+    font-size: 9pt;
+    background-color: #999999;
+    padding-top: 12px;
+    padding-right: 15px;
+    color: #FFFFFF;
+}
+
+.AccountBody {
+    padding: 5px;
+    background-image: url('../image/AccountBG.gif');
+    background-repeat: repeat-y;
+    background-position: left top;
+    width: 240px;
+    height: auto;
+}
+
+.AccountFooter {
+    background-position: left bottom;
+    width: 100%;
+    height: 6px;
+    background-image: url('../image/AccountBT.gif');
+    background-repeat: no-repeat;
+}
+
+.BankLogo {
+    float: left;
+}
+
+#MessageBox {
+    width: 400px;
+    height: auto;
+    border: 1px solid #C0C0C0;
+    background-color: #EEEEEE;
+    padding-right: 15px;
+    font-family: tahoma;
+    font-size: 8pt;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    margin-right: 30px;
+    margin-top: 30px;
+    margin-bottom: 5px;
+}
+
+.numInf {
+    direction: ltr;
+    text-align: left;
+}
+
+.PrgBar {
+    BACKGROUND-IMAGE: url('../Images/TransparentBG.png');
+    WIDTH: 100%;
+    HEIGHT: 100%;
+    POSITION: absolute;
+    TOP: 0px;
+    LEFT: 0px;
+}
+
+.PrgDIV {
+    WIDTH: 302px;
+    HEIGHT: 54px;
+    BACKGROUND-IMAGE: url('../Images/pleasewait.png');
+    BACKGROUND-REPEAT: no-repeat;
+    MARGIN-TOP: 400px;
+    MARGIN-RIGHT: auto;
+    MARGIN-LEFT: auto;
+}
+
+
+/* *****gridviewStyle******* */
+.mGrid {
+    width: 100%;
+    background-color: #fff;
+    margin: 0px 0 0px 0;
+    border: 1px solid #C0C0C0;
+    border-collapse: collapse;
+    direction: rtl;
+    text-align: center;
+    font-family: tahoma;
+    font-size: 8pt;
+}
+
+
+.mGrid a {
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #0033CC;
+    text-decoration: none;
+}
+
+.mGridRow {
+    border-style: none none solid none;
+    border-width: 1px;
+    border-color: #C3C3C3;
+    padding: 2px;
+    color: #333333;
+    height: 40px;
+}
+
+
+.mGridRow a {
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #0033CC;
+    text-decoration: none;
+}
+
+.mGrid th {
+    padding: 4px 2px;
+    color: #fff;
+    background: #424242 url(grd_head.png) repeat-x top;
+    border-left: solid 1px #525252;
+    font-size: 8pt;
+    height: 30px;
+    font-family: tahoma;
+    font-weight: normal;
+
+}
+
+.mGridRow:hover {
+    background-image: url('grd_alt.png');
+    background-repeat: repeat-x;
+}
+
+.mGrid .alt {
+    background: #fcfcfc repeat-x top;
+    border-style: none none solid none;
+    border-width: 1px;
+    border-color: #B2B2B2;
+    height: 40px;
+    color: #333333;
+}
+
+.mGrid .alt a {
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #0033CC;
+    text-decoration: none;
+}
+
+.mGrid .alt:hover {
+    background-image: url('grd_alt.png');
+    background-repeat: repeat-x;
+}
+
+.mGrid .pgr {
+    background: #efefef repeat-x bottom;
+    background-image: url('grd_pgr.png');
+}
+
+.ManualPgr {
+
+    height: 35px;
+    width: 100%;
+    background: #efefef repeat-x bottom;
+    background-image: url('grd_pgr.png');
+}
+
+.mGrid .pgr table {
+    margin: 0px 0;
+}
+
+.mGrid .pgr td {
+    border-style: none;
+    border-width: 0;
+    padding: 0 6px;
+    font-weight: bold;
+    color: #FF0000;
+    line-height: 12px;
+    height: 20px;
+}
+
+.mGrid .pgr a {
+    color: #999999;
+    text-decoration: none;
+}
+
+.mGrid .pgr a:hover {
+    color: #000;
+    text-decoration: none;
+}
+
+/* *******end******** */
+
+.summary {
+    border: 1px solid #999999;
+    overflow: auto;
+    padding: 15px;
+}
+
+.summary tr td {
+    height: 30px;
+    height: auto;
+}
+
+.gridlinkButton {
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #0033CC;
+    text-decoration: none;
+}
+
+.errorTxt {
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 8pt;
+    COLOR: #FF0000;
+}
+
+.linkBtn {
+    FONT-FAMILY: tahoma;
+    FONT-SIZE: 8pt;
+    COLOR: #0000FF;
+    TEXT-DECORATION: none;
+}
+
+
+.mciFaCountBtn {
+    background-position: center center;
+    width: 36px;
+    height: 31px;
+    background-image: url('../images/projectIcon/webFormBody/button/mciFaSentCount.png');
+    background-repeat: no-repeat;
+}
+
+.mciFaCountBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/mciFaSentCount_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.mciEnCountBtn {
+    background-position: center center;
+    width: 36px;
+    height: 31px;
+    background-image: url('../images/projectIcon/webFormBody/button/mciEnSentCount.png');
+    background-repeat: no-repeat;
+}
+
+.mciEnCountBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/mciFaSentCount_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.mtnEnCountBtn {
+    background-position: center center;
+    width: 36px;
+    height: 31px;
+    background-image: url('../images/projectIcon/webFormBody/button/mtnEnSentCount.png');
+    background-repeat: no-repeat;
+}
+
+.mtnEnCountBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/mtnEnSentCount_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.mtnFaCountBtn {
+    background-position: center center;
+    width: 36px;
+    height: 31px;
+    background-image: url('../images/projectIcon/webFormBody/button/mtnFaSentCount.png');
+    background-repeat: no-repeat;
+}
+
+.mtnFaCountBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/mtnFaSentCoun_hovert.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+
+.addSingleNumberBtn {
+    background-position: center center;
+    width: 36px;
+    height: 31px;
+    background-image: url('../images/projectIcon/webFormBody/button/addSingleNumber.png');
+    background-repeat: no-repeat;
+}
+
+.addSingleNumberBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/addSingleNumber_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.addRangeNumberBtn {
+    background-position: center center;
+    width: 36px;
+    height: 31px;
+    background-image: url('../images/projectIcon/webFormBody/button/addrangeNumber.png');
+    background-repeat: no-repeat;
+}
+
+.addRangeNumberBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/addrangeNumber_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.addStaticNumberBtn {
+    BACKGROUND-POSITION: center center;
+    WIDTH: 36px;
+    HEIGHT: 31px;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/addStaticNumber.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.addStaticNumberBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/addStaticNumberH.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.addRandomNumberBtn {
+    background-position: center center;
+    width: 36px;
+    height: 31px;
+    background-image: url('../images/projectIcon/webFormBody/button/addRandomNumber.png');
+    background-repeat: no-repeat;
+}
+
+.addRandomNumberBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/addRandomNumber_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.addListNumberBtn {
+    background-position: center center;
+    width: 36px;
+    height: 31px;
+    background-image: url('../images/projectIcon/webFormBody/button/addListNumber.png');
+    background-repeat: no-repeat;
+}
+
+.addListNumberBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/addListNumber_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.moveToArchive {
+    background-position: center center;
+    width: 36px;
+    height: 31px;
+    background-image: url('../images/projectIcon/webFormBody/button/addToArchiveBtn.png');
+    background-repeat: no-repeat;
+}
+
+.moveToArchive:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/addToArchiveBtn_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+
+.phonebooks {
+    background-position: center center;
+    width: 36px;
+    height: 31px;
+    background-image: url('../images/projectIcon/webFormBody/button/phonebooks.png');
+    background-repeat: no-repeat;
+}
+
+.phonebooks:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/phonebooksH.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.addNumberFromTxtFileBtn {
+    background-position: center center;
+    width: 36px;
+    height: 31px;
+    background-image: url('../images/projectIcon/webFormBody/button/addNumberFromTextFile.png');
+    background-repeat: no-repeat;
+}
+
+.addNumberFromTxtFileBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/addNumberFromTextFile_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.addNumberFromExcelFileBtn {
+    background-position: center center;
+    width: 36px;
+    height: 31px;
+    background-image: url('../images/projectIcon/webFormBody/button/addNumberFromexcelFile.png');
+    background-repeat: no-repeat;
+}
+
+.addNumberFromExcelFileBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/addNumberFromexcelFile_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+
+.btnDelete {
+    BACKGROUND-POSITION: center center;
+    WIDTH: 36px;
+    HEIGHT: 31px;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/delete.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.btnDelete:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/delete_hover.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer
+}
+
+.btnMarkall {
+    BACKGROUND-POSITION: center center;
+    WIDTH: 36px;
+    HEIGHT: 31px;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/mark all.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.btnMarkall:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/mark all_hover.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer
+}
+
+.btnDontShow {
+    BACKGROUND-POSITION: center center;
+    WIDTH: 36px;
+    HEIGHT: 31px;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/power.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.btnDontShow:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/power.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer;
+}
+
+.btnMarkNone {
+    BACKGROUND-POSITION: center center;
+    WIDTH: 36px;
+    HEIGHT: 31px;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/mark none.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.btnMarkNone:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/mark none_hover.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer;
+}
+
+.numbersTransmitt {
+    BACKGROUND-POSITION: center center;
+    WIDTH: 36px;
+    HEIGHT: 31px;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/numberTransmitt.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.numbersTransmitt:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/numberTransmitt_hover.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer;
+}
+
+.NextList {
+    BACKGROUND-POSITION: center center;
+    WIDTH: 36px;
+    HEIGHT: 31px;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/nextList_hover.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.NextList:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/nextList.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer;
+}
+
+.btnPrint {
+    BACKGROUND-POSITION: center center;
+    WIDTH: 36px;
+    HEIGHT: 31px;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/print.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.btnPrint:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/print_hover.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer
+}
+
+.btnexcel {
+    BACKGROUND-POSITION: center center;
+    WIDTH: 36px;
+    HEIGHT: 31px;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/excelt.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.btnexcel:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/excel_hover.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer;
+}
+
+
+.btnReturn {
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/return.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BORDER-STYLE: none;
+    FONT-FAMILY: tahoma;
+    FONT-SIZE: 8pt;
+    COLOR: #FFFFFF;
+    FONT-STYLE: normal;
+    VERTICAL-ALIGN: middle;
+    TEXT-DECORATION: none;
+    TEXT-ALIGN: center;
+    LINE-HEIGHT: 25px;
+    DISPLAY: inline-block;
+    CURSOR: pointer;
+    DISPLAY: inline-block;
+    width: 100px;
+    height: 27px
+}
+
+.btnReturn:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/return_hover.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer
+}
+
+.btnSearch {
+    BACKGROUND-POSITION: center center;
+    WIDTH: 36px;
+    HEIGHT: 31px;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/search.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.btnSearch:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/search_hover.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer
+}
+
+.ReturnBtn {
+    WIDTH: 36px;
+    HEIGHT: 31px;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/returnBlue.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.ReturnBtn:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/returnBlue_hover.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer;
+}
+
+.ReturnBluBtn {
+    WIDTH: 36px;
+    HEIGHT: 31px;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/returnBlue.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.ReturnBluBtn:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/returnBlue_hover.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer;
+}
+
+.ReturnBluBtnNew {
+    WIDTH: 36px;
+    HEIGHT: 31px;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/returnBlue.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.ReturnBluBtnNew:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/returnBlue_hover.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer;
+}
+
+
+.advanceSend {
+    width: 36px;
+    height: 31px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/advanceSend.png');
+    background-repeat: no-repeat;
+}
+
+.advanceSend:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/advanceSend_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.dbSend {
+    width: 36px;
+    height: 31px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/dbSend.png');
+    background-repeat: no-repeat;
+}
+
+.dbSend:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/dbSend_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.convertFaEnBtn {
+    width: 25px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/convertEF.png');
+    background-repeat: no-repeat;
+}
+
+.convertFaEnBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/convertEF_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.sentListBtn {
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/sentList.png');
+    background-repeat: no-repeat;
+}
+
+.sentListBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/sentList_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.notSentListBtn {
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/notSendBtn.png');
+    background-repeat: no-repeat;
+}
+
+.notSentListBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/notSendBtn_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.requestSendCountBtn {
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/requestCountBtn.png');
+    background-repeat: no-repeat;
+}
+
+.requestSendCountBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/requestCountBtn_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.mtnBtn {
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/mtn.png');
+    background-repeat: no-repeat;
+}
+
+.mtnBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/mtn_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.mciBtn {
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/mci.png');
+    background-repeat: no-repeat;
+}
+
+.mciBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/mci_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.otherLines {
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/otherLines.png');
+    background-repeat: no-repeat;
+}
+
+.otherLines:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/otherLines_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.refreshBtn {
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/refresh.png');
+    background-repeat: no-repeat;
+}
+
+.refreshBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/refresh_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+
+.receiveCountBtn {
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/recieveCount.png');
+    background-repeat: no-repeat;
+}
+
+.receiveCountBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/recieveCount_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.TodayreceiveCountBtn {
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/TodayRrecieveCount.png');
+    background-repeat: no-repeat;
+}
+
+.TodayreceiveCountBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/TodayRrecieveCount_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.unreadSMSBtn {
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/unreaddSMS.png');
+    background-repeat: no-repeat;
+}
+
+.unreadSMSBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/unreaddSMS_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.markAsRead {
+    background-position: center center;
+    width: 36px;
+    height: 31px;
+    background-image: url('../images/projectIcon/webFormBody/button/markAsRead.png');
+    background-repeat: no-repeat;
+}
+
+.markAsRead:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/markAsRead_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.payBtn {
+    background-position: center center;
+    width: 36px;
+    height: 31px;
+    background-image: url('../images/projectIcon/webFormBody/button/payBtn.png');
+    background-repeat: no-repeat;
+}
+
+.payBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/payBtn_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.viewRecievesBtn {
+    background-position: center center;
+    width: 36px;
+    height: 31px;
+    background-image: url('../images/projectIcon/webFormBody/button/viewReceiveSms.png');
+    background-repeat: no-repeat;
+}
+
+.viewRecievesBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/viewReceiveSms_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.sentMokhaberatBtn {
+
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/sentMokhaberatBtn.png');
+    background-repeat: no-repeat;
+}
+
+.sentMokhaberatBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/sentMokhaberatBtn_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.notSentMokhaberatBtn {
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/notsentMokhaberatBtn.png');
+    background-repeat: no-repeat;
+}
+
+.notSentMokhaberatBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/notsentMokhaberatBtn_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+
+
+
+
+.transactionBtn {
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/tarakoneshCode.png');
+    background-repeat: no-repeat;
+}
+
+.transactionBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/tarakoneshCode_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.dateTimeBtn {
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/dateTimeBtn.png');
+    background-repeat: no-repeat;
+}
+
+.dateTimeBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/dateTimeBtn_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+
+.SendCodeBtn {
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/SendCode.png');
+    background-repeat: no-repeat;
+}
+
+.SendCodeBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/SendCode_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+
+.SentMobileBtn {
+
+
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/sentMobileBtn.png');
+    background-repeat: no-repeat;
+}
+
+.SentMobileBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/sentMobileBtn_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+
+.notSentMobileBtn {
+
+    width: 24px;
+    height: 22px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/notSentMobileBtn.png');
+    background-repeat: no-repeat;
+}
+
+.notSentMobileBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/notSentMobileBtn_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.saveAsTeml {
+    WIDTH: 25px;
+    HEIGHT: 22px;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/saveBtn.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.saveAsTeml:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/saveBtnH.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer;
+}
+
+.smsTemplate {
+    WIDTH: 25px;
+    HEIGHT: 22px;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/sms_template.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.smsTemplate:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/sms_templateH.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer;
+}
+
+.convertFaToEnBtn {
+    WIDTH: 25px;
+    HEIGHT: 22px;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/convertFaToEn.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.convertFaToEnBtn:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/convertFaToEn_hover.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer;
+}
+
+.smsTemplate {
+    WIDTH: 25px;
+    HEIGHT: 22px;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/sms_template.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.smsTemplate:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/sms_templateH.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer;
+}
+
+.convertEnToFaBtn {
+    WIDTH: 25px;
+    HEIGHT: 22px;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/convertEnToFa.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.convertEnToFaBtn:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/convertEnToFa_hover.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    CURSOR: pointer;
+}
+
+
+.dynamicSend {
+    width: 36px;
+    height: 31px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/dynamicSend.png');
+    background-repeat: no-repeat;
+}
+
+.dynamicSend:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/dynamicSend_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.excelSend {
+    width: 36px;
+    height: 31px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/excelSend.png');
+    background-repeat: no-repeat;
+}
+
+.excelSend:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/excelSend_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.groupSend {
+    width: 36px;
+    height: 31px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/groupSend.png');
+    background-repeat: no-repeat;
+}
+
+.groupSend:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/groupSend_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.singleSend {
+    width: 36px;
+    height: 31px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/singleSend.png');
+    background-repeat: no-repeat;
+}
+
+.singleSend:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/singleSend_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.saveNumbersBtn {
+    width: 36px;
+    height: 31px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/saveNumbers.png');
+    background-repeat: no-repeat;
+}
+
+.saveNumbersBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/saveNumbers_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.phoneBookBtn {
+    width: 36px;
+    height: 31px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/phoneBook.png');
+    background-repeat: no-repeat;
+}
+
+.phoneBookBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/phoneBook_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.SaveBtn {
+    width: 36px;
+    height: 31px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/save.png');
+    background-repeat: no-repeat;
+}
+
+.SaveBtn:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/save_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+.refreshBtn2 {
+    width: 36px;
+    height: 31px;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/refresh2.png');
+    background-repeat: no-repeat;
+}
+
+.refreshBtn2:hover {
+    background-image: url('../images/projectIcon/webFormBody/button/refresh2_hover.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    cursor: pointer;
+}
+
+
+.registerBtn {
+    BACKGROUND-POSITION: center center;
+    WIDTH: 100px;
+    HEIGHT: 27px;
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/register.png');
+    BORDER-STYLE: none;
+    FONT-FAMILY: tahoma;
+    FONT-SIZE: 8pt;
+    COLOR: #FFFFFF;
+    FONT-STYLE: normal;
+    VERTICAL-ALIGN: middle;
+    TEXT-DECORATION: none;
+    TEXT-ALIGN: center;
+    LINE-HEIGHT: 25px;
+    DISPLAY: inline-block;
+    HEIGHT: 25px;
+    DISPLAY: inline-block;
+}
+
+.registerBtn:hover {
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/register_hover.png');
+    CURSOR: pointer
+}
+
+.TemplateSMSBtn {
+    BACKGROUND-POSITION: center center;
+    WIDTH: 100px;
+    HEIGHT: 27px;
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/template.png');
+    BORDER-STYLE: none;
+    FONT-FAMILY: tahoma;
+    FONT-SIZE: 8pt;
+    COLOR: #FFFFFF;
+    FONT-STYLE: normal;
+    VERTICAL-ALIGN: middle;
+    TEXT-DECORATION: none;
+    TEXT-ALIGN: center;
+    LINE-HEIGHT: 25px;
+    DISPLAY: inline-block;
+    DISPLAY: inline-block;
+    CURSOR: pointer;
+    PADDING-RIGHT: 7px
+}
+
+.TemplateSMSBtn:hover {
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/template_hover.png');
+    CURSOR: pointer
+}
+
+.readExcelBtn {
+    BACKGROUND-POSITION: center center;
+    WIDTH: 100px;
+    HEIGHT: 27px;
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/excelExport.png');
+    BORDER-STYLE: none;
+    FONT-FAMILY: tahoma;
+    FONT-SIZE: 8pt;
+    COLOR: #FFFFFF;
+    FONT-STYLE: normal;
+    VERTICAL-ALIGN: middle;
+    TEXT-DECORATION: none;
+    TEXT-ALIGN: center;
+    LINE-HEIGHT: 25px;
+    DISPLAY: inline-block;
+    DISPLAY: inline-block;
+    CURSOR: pointer
+}
+
+.readExcelBtn:hover {
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/excelExport_hover.png');
+    CURSOR: pointer
+}
+
+.mainBtn {
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-image: url('../images/projectIcon/webFormBody/button/Mainbutton.png');
+    border-style: none;
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #FFFFFF;
+    font-style: normal;
+    vertical-align: middle;
+    text-decoration: none;
+    text-align: center;
+    line-height: 25px;
+    display: inline-block;
+    height: 30px;
+    width: 100px;
+    background-color: transparent;
+    text-align: center;
+}
+
+.SendSMSBtn {
+    background-position: center center;
+    width: 100px;
+    height: 27px;
+    background-repeat: no-repeat;
+    background-image: url('../images/projectIcon/webFormBody/button/send.png');
+    border-style: none;
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #FFFFFF;
+    font-style: normal;
+    vertical-align: middle;
+    text-decoration: none;
+    text-align: center;
+    line-height: 25px;
+    display: inline-block;
+    cursor: pointer;
+    padding-right: 18px;
+    background-color: transparent;
+}
+
+.SendSMSBtn:hover {
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/send_hover.png');
+    CURSOR: pointer
+}
+
+.advanceSearch {
+    BACKGROUND-POSITION: center center;
+    WIDTH: 130px;
+    HEIGHT: 27px;
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/Advancesearch.png');
+    BORDER-STYLE: none;
+    FONT-FAMILY: tahoma;
+    FONT-SIZE: 8pt;
+    COLOR: #FFFFFF;
+    FONT-STYLE: normal;
+    VERTICAL-ALIGN: middle;
+    TEXT-DECORATION: none;
+    TEXT-ALIGN: center;
+    LINE-HEIGHT: 25px;
+    DISPLAY: inline-block;
+    DISPLAY: inline-block;
+    CURSOR: pointer
+}
+
+.advanceSearch:hover {
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/Advancesearch_hover.png');
+    CURSOR: pointer
+}
+
+.viewAll {
+    BACKGROUND-POSITION: center center;
+    padding-right: 12px;
+    WIDTH: 100px;
+    HEIGHT: 27px;
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/viewAll.png');
+    BORDER-STYLE: none;
+    FONT-FAMILY: tahoma;
+    FONT-SIZE: 8pt;
+    COLOR: #FFFFFF;
+    FONT-STYLE: normal;
+    VERTICAL-ALIGN: middle;
+    TEXT-DECORATION: none;
+    TEXT-ALIGN: center;
+    LINE-HEIGHT: 25px;
+    DISPLAY: inline-block;
+    DISPLAY: inline-block;
+    CURSOR: pointer
+}
+
+.viewAll:hover {
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/viewAll_hover.png');
+    cursor: pointer;
+}
+
+.activeServiceBtn {
+    background-position: center center;
+    padding-right: 12px;
+    width: 100px;
+    height: 27px;
+    background-repeat: no-repeat;
+    background-image: url('../images/projectIcon/webFormBody/button/activeService.png');
+    border-style: none;
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #FFFFFF;
+    font-style: normal;
+    vertical-align: middle;
+    text-decoration: none;
+    text-align: center;
+    line-height: 25px;
+    display: inline-block;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.activeServiceBtn:hover {
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/activeService_hover.png');
+    cursor: pointer;
+}
+
+.addBtn {
+    background-image: url('../images/projectIcon/webFormBody/button/addBtn.png');
+    background-position: center center;
+    width: 100px;
+    height: 27px;
+    background-repeat: no-repeat;
+    border-style: none;
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #FFFFFF;
+    font-style: normal;
+    vertical-align: middle;
+    text-decoration: none;
+    text-align: center;
+    line-height: 25px;
+    display: inline-block;
+    display: inline-block;
+    cursor: pointer;
+    padding-right: 18px;
+    background-color: transparent;
+}
+
+.addBtn:hover {
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/addBtn_hover.png');
+    CURSOR: pointer
+}
+
+.internetPayBtn {
+    background-position: center center;
+    width: 143px;
+    height: 27px;
+    background-repeat: no-repeat;
+    background-image: url('../images/projectIcon/webFormBody/button/internetPay.png');
+    border-style: none;
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #FFFFFF;
+    font-style: normal;
+    vertical-align: middle;
+    text-decoration: none;
+    text-align: center;
+    line-height: 25px;
+    display: inline-block;
+    display: inline-block;
+}
+
+.internetPayBtn:hover {
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/internetPay_hover.png');
+    cursor: pointer;
+}
+
+.panelPayBtn {
+    background-position: center center;
+    width: 143px;
+    height: 27px;
+    background-repeat: no-repeat;
+    background-image: url('../images/projectIcon/webFormBody/button/panelPay.png');
+    border-style: none;
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #FFFFFF;
+    font-style: normal;
+    vertical-align: middle;
+    text-decoration: none;
+    text-align: center;
+    line-height: 25px;
+    display: inline-block;
+    display: inline-block;
+}
+
+.panelPayBtn:hover {
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/panelPay_hover.png');
+    cursor: pointer;
+}
+
+
+
+.mainBtn:hover {
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/Mainbutton_hover.png');
+    CURSOR: pointer;
+}
+
+.searchBtn {
+    background-position: center center;
+    width: 100px;
+    height: 27px;
+    background-repeat: no-repeat;
+    background-image: url('../images/projectIcon/webFormBody/button/searchbtn.png');
+    border-style: none;
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #FFFFFF;
+    font-style: normal;
+    vertical-align: middle;
+    text-decoration: none;
+    text-align: center;
+    line-height: 25px;
+    display: inline-block;
+    display: inline-block;
+}
+
+.searchBtn:hover {
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-image: url('../images/projectIcon/webFormBody/button/searchbtn_hover.png');
+    cursor: pointer;
+}
+
+
+.PrintBTN {
+    height: 31px;
+    WIDTH: 35px;
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/print.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.PrintBTN:Hover {
+    BACKGROUND-POSITION: center center;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/button/print_hover.png');
+    BACKGROUND-REPEAT: no-repeat;
+    CURSOR: pointer
+}
+
+.popUpToolTip {
+    -moz-border-radius: 3px;
+    height: auto;
+    line-height: 18px;
+    padding: 2px;
+    border: 1px solid #B3C6FF;
+    background-color: #F5F5F5;
+    text-align: center;
+    position: absolute;
+    display: none;
+    font-family: tahoma;
+    font-size: 7pt;
+    color: #333333;
+    width: 110px;
+}
+
+.seprator {
+    background-position: right center;
+    padding-right: 10px;
+    background-repeat: no-repeat;
+    background-image: url('back.png');
+}
+
+.toolBar {
+    -moz-border-radius: 3px;
+    border: 1px dotted #999999;
+    height: 30px;
+    background-color: #FFFFFF;
+    width: 99.1%;
+    padding-right: 5px;
+    padding-top: 5px;
+    padding-bottom: 12px;
+    margin-top: 5px;
+}
+
+.sbox {
+    min-height: 180px;
+    width: 500px;
+    background-position: 0px 0px;
+    background-image: url('../images/projectIcon/webFormBody/designPics/advanceSearchBack.png');
+    background-repeat: no-repeat;
+    padding-top: 5px;
+}
+
+.searchResultText {
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 8px;
+    COLOR: #0033CC;
+}
+
+.smsText {
+    PADDING: 2px;
+    BACKGROUND-COLOR: #F3F3F3;
+    BORDER: 1px dotted #A4A4FF;
+}
+
+.smsText2 {
+    BORDER-COLOR: #0066CC;
+    BORDER-STYLE: solid solid solid solid;
+    HEIGHT: 20px;
+    BORDER-WIDTH: 1px;
+    FONT-SIZE: 8pt;
+    HEIGHT: auto;
+    LINE-HEIGHT: 20px;
+    MARGIN: 5px;
+    -MOZ-BORDER-RADIUS: 3px;
+    WIDTH: 90%;
+    PADDING: 2px;
+    BACKGROUND-COLOR: #F3F3F3;
+    MAX-HEIGHT: 100px;
+    WORD-WRAP: break;
+    COLOR: #000000;
+}
+
+.smsText3 {
+    BORDER-COLOR: gray;
+    BORDER-STYLE: solid solid solid solid;
+    HEIGHT: 20px;
+    BORDER-WIDTH: 1px;
+    FONT-SIZE: 8pt;
+    HEIGHT: auto;
+    LINE-HEIGHT: 20px;
+    MARGIN: 5px;
+    -MOZ-BORDER-RADIUS: 3px;
+    WIDTH: 90%;
+    PADDING: 2px;
+    BACKGROUND-COLOR: #D4D4D4;
+    MAX-HEIGHT: 100px;
+    WORD-WRAP: break;
+    COLOR: #000000;
+}
+
+.smsTextD {
+    PADDING: 2px;
+    BACKGROUND-COLOR: #F3F3F3;
+    BORDER: 1px dotted #A4A4FF;
+}
+
+.smsTextD:hover {
+    cursor: pointer
+}
+
+.receiveSmsBack {
+    background-position: left top;
+    background-image: url('../images/projectIcon/webFormBody/designPics/receiveBack.png');
+    background-repeat: no-repeat;
+    width: 450px
+}
+
+.okA {
+    text-decoration: none;
+    font-family: Tahoma;
+    font-size: 8pt;
+    color: #333333;
+}
+
+.okA:hover {
+    font-family: Tahoma;
+    font-size: 8pt;
+    color: #0033CC;
+}
+
+.webUserTextActive {
+    background-image: url('../images/activeService/bg.png');
+    font-size: 8pt;
+    font-family: Tahoma;
+}
+
+.webUserTextHighlight {
+    background-image: url('../images/activeService/blu_bg.png');
+    font-size: 8pt;
+    font-family: Tahoma;
+}
+
+.webUserTextActive .sn,
+.webUserTextHighlight .sn {
+    font-size: 8pt;
+    font-family: Tahoma;
+    color: #FFFFFF;
+}
+
+.webUserTextActive .pr,
+.webUserTextHighlight .pr {
+    font-size: 8pt;
+    font-family: Tahoma;
+    color: #F3F3F3;
+}
+
+.webUserTextActive .act,
+.webUserTextHighlight .act {
+    color: #66CCFF;
+}
+
+.webUserTextActive .prt,
+.webUserTextHighlight .prt {
+    color: #DFDF00;
+}
+
+.NoActivDiv {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-image: url('../images/projectIcon/webFormBody/designPics/Whilepixel.png');
+    text-align: center;
+}
+
+.alertNoActive {
+    background-position: center center;
+    width: 411px;
+    height: 256px;
+    background-image: url('../images/projectIcon/webFormBody/designPics/inactiveBox.png');
+    background-repeat: no-repeat;
+    margin: auto;
+    position: relative;
+    direction: rtl;
+    text-align: right;
+    top: 150px;
+}
+
+.WebUserGridViewEmptyDataText {
+    border: 1px solid #CCCCCC;
+    color: #333333;
+    font-size: 8pt;
+}
+
+.webUserTextBox,
+.webUserTextBoxNew,
+.tsms,
+textarea,
+input[type="text"] {
+    resize: none;
+    height: 17px;
+    border-radius: 3px;
+    BORDER: 1px solid #CCCCCC;
+    FONT-FAMILY: tahoma;
+    FONT-SIZE: 8pt;
+    COLOR: #000000;
+    FONT-STYLE: normal;
+}
+
+.webUserTextBox:hover,
+.webUserTextBoxNew:hover,
+.tsms:hover,
+textarea:hover {
+    border: 1px solid #BBBBBB;
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #000000;
+    font-style: normal;
+}
+
+.webUserTextBox:focus,
+.webUserTextBoxNew:focus,
+textarea:focus {
+    border: 1px solid #71AAFF;
+    font-family: tahoma;
+    font-size: 8pt;
+    color: #000000;
+    font-style: normal;
+}
+
+select,
+.dropDown {
+    font-family: tahoma;
+    color: #000000;
+    font-size: 8pt;
+    border-radius: 3px;
+    BORDER: 1px solid #CCCCCC;
+    height: 22px;
+}
+
+
+input[type="file"] {
+    resize: none;
+    height: 21px;
+    border-radius: 3px;
+    BORDER: 1px solid #CCCCCC;
+    FONT-FAMILY: tahoma;
+    FONT-SIZE: 8pt;
+    COLOR: #000000;
+    FONT-STYLE: normal;
+}
+.mGridRow {
+    border-style: none none solid none;
+    border-width: 1px;
+    border-color: #C3C3C3;
+    padding: 2px;
+    color: #333333;
+    height: 40px;
+}
+.mGrid {
+    width: 100%;
+    background-color: #fff;
+    margin: 0px 0 0px 0;
+    border: 1px solid #C0C0C0;
+    border-collapse: collapse;
+    direction: rtl;
+    text-align: center;
+    font-family: tahoma;
+    font-size: 8pt;
+}
+.myGrid th {
+    padding: 4px 2px;
+    color: #fff;
+    background: #424242 url(../image/grd_head.png) repeat-x top;
+    border-left: solid 1px #525252;
+    font-size: 8pt;
+    height: 30px;
+    font-family: tahoma;
+    font-weight: normal;
+}

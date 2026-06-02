@@ -1,0 +1,4 @@
+[23-Feb-2025 10:52:38 Asia/Tehran] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/roycecer/new.hamyartarkhis.com/core/app/Http/Controllers/AuthController.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/roycecer/new.hamyartarkhis.com/core/app/Http/Controllers/AuthController.php on line 23

@@ -1,0 +1,50 @@
+
+   Illuminate\Database\QueryException 
+
+  SQLSTATE[HY000] [2002] Connection timed out (Connection: mysql, SQL: select * from `users` where exists (select * from `roles` inner join `role_user` on `roles`.`id` = `role_user`.`role_id` where `users`.`id` = `role_user`.`user_id` and `name` = manager) and `active` = 1)
+
+  at new.hamyartarkhis.com/core/vendor/laravel/framework/src/Illuminate/Database/Connection.php:829
+    825▕                     $this->getName(), $query, $this->prepareBindings($bindings), $e
+    826▕                 );
+    827▕             }
+    828▕ 
+  ➜ 829▕             throw new QueryException(
+    830▕                 $this->getName(), $query, $this->prepareBindings($bindings), $e
+    831▕             );
+    832▕         }
+    833▕     }
+
+      [2m+22 vendor frames [22m
+
+  23  new.hamyartarkhis.com/core/app/Console/Commands/Statistics.php:54
+      Illuminate\Database\Eloquent\Builder::get()
+      [2m+12 vendor frames [22m
+
+  36  new.hamyartarkhis.com/core/artisan:35
+      Illuminate\Foundation\Console\Kernel::handle(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+
+
+   Illuminate\Database\QueryException 
+
+  SQLSTATE[HY000] [2002] Connection timed out (Connection: mysql, SQL: select * from `users` where exists (select * from `roles` inner join `role_user` on `roles`.`id` = `role_user`.`role_id` where `users`.`id` = `role_user`.`user_id` and `name` = manager) and `active` = 1)
+
+  at new.hamyartarkhis.com/core/vendor/laravel/framework/src/Illuminate/Database/Connection.php:829
+    825▕                     $this->getName(), $query, $this->prepareBindings($bindings), $e
+    826▕                 );
+    827▕             }
+    828▕ 
+  ➜ 829▕             throw new QueryException(
+    830▕                 $this->getName(), $query, $this->prepareBindings($bindings), $e
+    831▕             );
+    832▕         }
+    833▕     }
+
+      [2m+22 vendor frames [22m
+
+  23  new.hamyartarkhis.com/core/app/Console/Commands/Statistics.php:54
+      Illuminate\Database\Eloquent\Builder::get()
+      [2m+12 vendor frames [22m
+
+  36  new.hamyartarkhis.com/core/artisan:35
+      Illuminate\Foundation\Console\Kernel::handle(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+

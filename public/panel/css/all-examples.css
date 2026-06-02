@@ -1,0 +1,23 @@
+* { margin: 0; padding: 0; }
+body { font: 13px "Trebuchet MS", Verdana, Helvetica, sans-serif; color: #666; }
+
+/* ================ STACK #2 ================ */
+.stack2 { position: relative;}
+.stack2 > img { position: relative; cursor: pointer; z-index: 2; }
+.stack2 ul { list-style: none; position: absolute; top: 7px; cursor: pointer; z-index: 1; }
+.stack2 ul li { position: absolute; }
+.stack2 ul li img
+{
+    border: 0;
+    width: 30px;
+}
+.stack2 ul li span { display: none; }
+.stack2 .openStack li span { FONT-FAMILY: tahoma; DISPLAY: block; HEIGHT: 17px; POSITION: absolute; TOP: 3px; RIGHT: 40px; LINE-HEIGHT: 14px; BORDER: 0; BACKGROUND-COLOR: #000; PADDING: 8px 10px 3px 10px; BORDER-RADIUS: 4px; -WEBKIT-BORDER-RADIUS: 4px; -MOZ-BORDER-RADIUS: 4px; COLOR: #fcfcfc; TEXT-ALIGN: center; TEXT-SHADOW: #000 1px 1px 1px; OPACITY: .85; FILTER: alpha(opacity = 85); FONT-SIZE: 8pt; WIDTH: 110px; }
+
+/* IE Fixes */
+.stack2 { _POSITION: absolute;  }
+.stack2 ul { _z-index:-1; _top:-15px; }
+.stack2 ul li {right:5px; }
+.backG { BACKGROUND-POSITION: center center; DISPLAY:none; BACKGROUND-IMAGE: url('../../images/projectIcon/webFormBody/designPics/shortcutMenuBack.png'); BACKGROUND-REPEAT: no-repeat; WIDTH: 204px; HEIGHT: 304px; position: absolute; left: 190px; top: 125px; }
+.SH_image:Hover { BACKGROUND-IMAGE: url('../../images/projectIcon/webFormBody/designPics/shCutH.png'); BACKGROUND-REPEAT: no-repeat; BACKGROUND-POSITION: center top; WIDTH: 93px; HEIGHT: 31px; }
+.SH_image{ BACKGROUND-IMAGE: url('../../images/projectIcon/webFormBody/designPics/shCut.png'); BACKGROUND-REPEAT: no-repeat; BACKGROUND-POSITION: center top; WIDTH: 93px; HEIGHT: 31px; }

@@ -1,0 +1,1290 @@
+body {
+    PADDING: 0px;
+    MARGIN: 0px;
+    FONT-SIZE: 8pt;
+    DIRECTION: rtl;
+    FONT-FAMILY: tahoma;
+}
+
+#Header {
+    BACKGROUND-POSITION: right top;
+    MIN-WIDTH: 1000px;
+    WIDTH: 100%;
+    HEIGHT: 118px;
+    MARGIN-RIGHT: auto;
+    MARGIN-LEFT: auto;
+    BACKGROUND-IMAGE: url('../image/UserPanel2/header_bg.png');
+    BACKGROUND-REPEAT: no-repeat;
+    COLOR: #CCCCCC;
+    POSITION: relative;
+}
+
+#HeaderP1 {
+    BACKGROUND-POSITION: right bottom;
+    Z-INDEX: 2;
+    POSITION: relative;
+    HEIGHT: 28px;
+    MIN-WIDTH: 1000px;
+    WIDTH: 100%;
+    FLOAT: right;
+    TEXT-ALIGN: right;
+    DIRECTION: rtl;
+    LINE-HEIGHT: 20px;
+    PADDING-RIGHT: 15px;
+    FONT-SIZE: 9pt;
+    COLOR: #CCCCCC;
+    TOP: 0px;
+    RIGHT: 0px;
+    BACKGROUND-IMAGE: url('../image/UserPanel2/headerP2.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+#HeaderP2 {
+    Z-INDEX: 2;
+    POSITION: relative;
+    BACKGROUND-POSITION: right center;
+    HEIGHT: 85px;
+    WIDTH: 860px;
+    MARGIN-TOP: 5px;
+    MARGIN-RIGHT: 15px;
+    MARGIN-LEFT: 5px;
+    FLOAT: right;
+    PADDING-RIGHT: 190px;
+    BACKGROUND-IMAGE: url('../image/UserPanel2/LOGO2.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.DetailsTable {
+    WIDTH: auto;
+    BORDER-SPACING: 0px;
+}
+
+.absLOGO {
+    BACKGROUND-IMAGE: url('../image/UserPanel2/leftTitle.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: left top;
+    WIDTH: 311px;
+    HEIGHT: 169px;
+    TOP: 0px;
+    LEFT: 0px;
+    POSITION: absolute;
+    Z-INDEX: 1;
+}
+
+.exitBTN {
+    BACKGROUND-POSITION: center bottom;
+    POSITION: absolute;
+    WIDTH: 72px;
+    HEIGHT: 28px;
+    TOP: 0px;
+    RIGHT: 908px;
+    BORDER-STYLE: none;
+    BACKGROUND-COLOR: transparent;
+    CURSOR: pointer;
+    BACKGROUND-IMAGE: url('../image/UserPanel2/exitBTN.png');
+    BACKGROUND-REPEAT: no-repeat;
+    LINE-HEIGHT: 28px;
+    VERTICAL-ALIGN: middle;
+    PADDING-BOTTOM: 8px;
+}
+
+.seps {
+    MARGIN-TOP: 4px;
+    BACKGROUND-POSITION: center top;
+    HEIGHT: 53px;
+    WIDTH: 213px;
+    BACKGROUND-IMAGE: url('../image/UserPanel2/rep.png');
+    BACKGROUND-REPEAT: no-repeat;
+    POSITION: relative;
+}
+
+.exitBTN:Hover {
+    BACKGROUND-IMAGE: url('../image/UserPanel2/exitBTNH.png');
+}
+
+.C1 {
+    BACKGROUND-POSITION: right top;
+    WIDTH: auto;
+    LINE-HEIGHT: 35px;
+    PADDING-RIGHT: 8px;
+    VERTICAL-ALIGN: middle;
+    BACKGROUND-IMAGE: url('../image/UserPanel/VrSep.png');
+    BACKGROUND-REPEAT: repeat-y;
+}
+
+.C2 {
+    WIDTH: auto;
+    LINE-HEIGHT: 35px;
+    PADDING-RIGHT: 8px;
+    VERTICAL-ALIGN: middle;
+}
+
+.GreenLight {
+    BACKGROUND-POSITION: right center;
+    WIDTH: auto;
+    HEIGHT: 35px;
+    BACKGROUND-IMAGE: url('../image/UserPanel/GreenON.png');
+    BACKGROUND-REPEAT: no-repeat;
+    PADDING-RIGHT: 20px;
+    VERTICAL-ALIGN: middle;
+    MARGIN-LEFT: 15px;
+    LINE-HEIGHT: 22px;
+    POSITION: relative;
+    PADDING-TOP: 3px;
+    PADDING-BOTTOM: 3px;
+}
+
+.RedLight {
+    BACKGROUND-POSITION: right center;
+    WIDTH: auto;
+    HEIGHT: 35px;
+    BACKGROUND-IMAGE: url('../image/UserPanel/RedON.png');
+    BACKGROUND-REPEAT: no-repeat;
+    PADDING-RIGHT: 20px;
+    VERTICAL-ALIGN: middle;
+    MARGIN-LEFT: 15px;
+    LINE-HEIGHT: 35px;
+    POSITION: relative;
+    PADDING-TOP: 3px;
+    PADDING-BOTTOM: 3px;
+}
+
+.TRS {
+    BACKGROUND-IMAGE: url('../image/UserPanel/HrSep.png');
+    BACKGROUND-REPEAT: repeat-x;
+    BACKGROUND-POSITION: left top;
+}
+
+.SendStatus {
+    BACKGROUND-POSITION: left 6px;
+    WIDTH: auto;
+    HEIGHT: 35px;
+    VERTICAL-ALIGN: middle;
+    POSITION: relative;
+    PADDING-TOP: 3px;
+    PADDING-BOTTOM: 3px;
+    BACKGROUND-IMAGE: url('../image/UserPanel/tick-icon.png');
+    BACKGROUND-REPEAT: no-repeat;
+    PADDING-LEFT: 25px;
+    MARGIN-LEFT: 25px;
+}
+
+.RecStatus {
+    BACKGROUND-POSITION: left 6px;
+    WIDTH: auto;
+    HEIGHT: 35px;
+    VERTICAL-ALIGN: middle;
+    POSITION: relative;
+    PADDING-TOP: 3px;
+    PADDING-BOTTOM: 3px;
+    BACKGROUND-IMAGE: url('../image/UserPanel/tick-icon.png');
+    BACKGROUND-REPEAT: no-repeat;
+    PADDING-LEFT: 25px;
+    MARGIN-LEFT: 20px;
+    LEFT: -2px;
+}
+
+.Currency {
+    BACKGROUND-POSITION: right top;
+    BACKGROUND-IMAGE: url('../image/UserPanel/VrSep.png');
+    BACKGROUND-REPEAT: repeat-y;
+    LINE-HEIGHT: 25px;
+    TEXT-ALIGN: center;
+    PADDING-RIGHT: 6px;
+    PADDING-LEFT: 6px;
+}
+
+.SMStypes {
+    BACKGROUND-POSITION: right top;
+    WIDTH: 60px;
+    TEXT-ALIGN: center;
+    VERTICAL-ALIGN: top;
+    PADDING-TOP: 8px;
+    /*BACKGROUND-IMAGE: url('../image/UserPanel/VrSep.png');*/
+    BACKGROUND-REPEAT: repeat-y;
+}
+
+.Footer {
+    BACKGROUND-POSITION: right bottom;
+    WIDTH: 100%;
+    HEIGHT: 186px;
+    BACKGROUND-IMAGE: url('../image/UserPanel/Footer.png');
+    BACKGROUND-REPEAT: repeat-x;
+    MARGIN-TOP: -10px;
+}
+
+.CDetails {
+    BACKGROUND-POSITION: right 43px;
+    FLOAT: left;
+    HEIGHT: 68%;
+    WIDTH: 200px;
+    BACKGROUND-IMAGE: url('../image/UserPanel/FadeLogo.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.RightDetails {
+    BACKGROUND-POSITION: right top;
+    HEIGHT: 92px;
+    WIDTH: 377px;
+    MARGIN-TOP: 25px;
+    MARGIN-RIGHT: 0px;
+    FLOAT: right;
+    PADDING-RIGHT: 10px;
+    COLOR: #999999;
+}
+
+#pageHolderDiv {
+    POSITION: relative;
+    WIDTH: 900px;
+    OVERFLOW: hidden;
+    HEIGHT: 790px;
+    /*right: 42px;     float: right;*/
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 15px;
+    Z-INDEX: 1;
+}
+
+#mainDiv {
+    BORDER-COLOR: #d9d6d6;
+    BORDER-WIDTH: 1px;
+    WIDTH: 980px;
+    POSITION: relative;
+    FONT-FAMILY: Tahoma;
+    OVERFLOW: hidden;
+    MIN-HEIGHT: 800px;
+    BORDER-RIGHT-STYLE: solid;
+    BORDER-LEFT-STYLE: solid;
+    POSITION: relative;
+}
+
+#menuBarDiv {
+    WIDTH: 100%;
+    BACKGROUND-COLOR: #181818;
+    POSITION: relative;
+    HEIGHT: auto;
+    OVERFLOW: hidden;
+}
+
+#menuDiv {
+    POSITION: relative;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 16px;
+    TEXT-ALIGN: center;
+    WIDTH: 98%;
+    OVERFLOW: hidden;
+    BACKGROUND-REPEAT: no-repeat;
+   
+}
+
+#menuPlace {
+    BACKGROUND-POSITION: left bottom;
+    WIDTH: 100%;
+    OVERFLOW: hidden;
+    Z-INDEX: 900;
+    MIN-HEIGHT: 790px;
+}
+
+#spot {
+    POSITION: absolute;
+    TOP: 0px;
+    HEIGHT: 800px;
+    Z-INDEX: 900;
+    WIDTH: 100px;
+    BACKGROUND-COLOR: #0099FF;
+}
+
+.menuD {
+    POSITION: relative;
+    FLOAT: right;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 16px;
+    TEXT-ALIGN: center;
+    WIDTH: 100%;
+    /*265px;*/
+    OVERFLOW: hidden;
+    BACKGROUND-REPEAT: no-repeat;
+    TOP: 0px;
+
+}
+
+ #Footer {
+        BACKGROUND-POSITION: left top;
+        WIDTH: 100%;
+        HEIGHT: auto;
+        BACKGROUND-IMAGE: url(../images/masterPage/footer/Header_BG2.png);
+        BACKGROUND-REPEAT: repeat;
+        COLOR: #C0C0C0;
+        MIN-HEIGHT: 60px;
+        MAX-HEIGHT: 143px;
+        position: relative;
+        height: 75px;
+        margin-bottom: -20px;
+    }
+
+
+.menuTitle {
+    POSITION: relative;
+    BORDER: 1px solid #D2D2D2;
+    HEIGHT: 56px;
+    WIDTH: 262px;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 14px;
+    COLOR: #FFFFFF;
+    BACKGROUND-REPEAT: repeat-x;
+    RIGHT: 3px;
+    TEXT-ALIGN: right;
+    BACKGROUND-COLOR: #353535;
+}
+
+.menuTitle span {
+    POSITION: relative;
+    COLOR: #ffffff;
+    FONT-FAMILY: tahoma;
+    FONT-SIZE: 14px;
+    LINE-HEIGHT: 50px;
+    RIGHT: 10px;
+    FONT-WEIGHT: bold;
+}
+
+.smsTitle {
+    border-style: none;
+    cursor: pointer;
+    width: 100%;
+    height: 40px;
+    background-color: #E4E4E4;
+    background-image: url('../MasterPages/Images/SMSmenu.png');
+    background-repeat: no-repeat;
+    background-position: right center;
+}
+
+.emailTitle {
+    border-style: none;
+    cursor: pointer;
+    width: 100%;
+    height: 40px;
+    background-color: #E4E4E4;
+    background-image: url('../MasterPages/Images/Emailmenu.png');
+    background-repeat: no-repeat;
+    background-position: right center;
+}
+
+.level1 {
+    BORDER-STYLE: solid none solid solid;
+    BORDER-WIDTH: 1px;
+    BORDER-COLOR: #818181;
+    Z-INDEX: 100;
+    WIDTH: 90%;
+    /*244px;*/
+    COLOR: #000000;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 12px;
+    HEIGHT: 45px;
+    POSITION: relative;
+    TEXT-ALIGN: right;
+    LINE-HEIGHT: 45px;
+    CURSOR: pointer;
+    BACKGROUND-REPEAT: repeat-x;
+    BACKGROUND-IMAGE: url('../images/masterPage/menu/menuBody/SideBar_Title_Back.jpg');
+    DISPLAY: none;
+}
+
+.level1:hover {
+    cursor: pointer;
+    background-color: #272727;
+    background-image: url('../image/UserPanel2/img2.png');
+    background-repeat: no-repeat;
+}
+
+.level2 {
+    MIN-WIDTH: 90px;
+    MARGIN: 0px;
+    BACKGROUND-POSITION: left top;
+    BORDER-STYLE: none;
+    Z-INDEX: 100;
+    COLOR: #C0C0C0;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 8pt;
+    TEXT-ALIGN: right;
+    LINE-HEIGHT: 35px;
+    POSITION: relative;
+    HEIGHT: 35px;
+    WIDTH: 180px;
+    PADDING-RIGHT: 70px;
+    /*50px;*/
+    CURSOR: pointer;
+    BACKGROUND-IMAGE: url('../image/UserPanel2/img1A.png');
+    BACKGROUND-REPEAT: repeat-x;
+    /* WIDTH: 100%; */
+    BACKGROUND-COLOR: #F2F2F2;
+}
+
+.level2:hover {
+    cursor: pointer;
+    background-color: #EFEFEF;
+    background-image: url('../image/UserPanel2/img2.png');
+}
+
+.level3 {
+    POSITION: relative;
+    Z-INDEX: 300;
+    COLOR: Black;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 8pt;
+    TEXT-ALIGN: right;
+    /*width: 100%;*/
+    WIDTH: 100%;
+    RIGHT: 0px;
+    OVERFLOW: hidden;
+    /* background-image: url('../images/admin elements/SideBar_submenu_back.jpg');*/
+    BACKGROUND-REPEAT: repeat;
+    /* background-color: #FF6699;*/
+    DISPLAY: none;
+    BACKGROUND-COLOR: #F2F2F2;
+}
+
+.menuContent {
+    FONT-FAMILY: tahoma;
+    FONT-SIZE: 9px;
+    COLOR: #FFFFFF;
+    BACKGROUND-COLOR: #F2F2F2;
+}
+
+.image {
+    POSITION: relative;
+    WIDTH: 20px;
+    HEIGHT: 20px;
+    FLOAT: left;
+    LEFT: 15px;
+    TOP: 6px;
+}
+
+.level3 span p {
+    border-width: 1px;
+    border-color: #333333;
+    right: 0px;
+    height: 26px;
+    line-height: 26px;
+    padding-right: 15px;
+    margin-top: 0;
+    margin-bottom: 0;
+    background-color: #F2F2F2;
+    color: #141414;
+    border-bottom-style: solid;
+    font-size: 8pt;
+}
+
+.level3 span p:hover {
+    COLOR: #000000;
+    BACKGROUND-COLOR: #CECECE;
+}
+
+.level3 span p a {
+    TEXT-DECORATION: none;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 8pt;
+    CURSOR: pointer;
+}
+
+.level1 span p {
+    POSITION: relative;
+    MARGIN-RIGHT: 15px;
+    /*  width: 100%;*/
+    MARGIN-TOP: 0;
+}
+
+.level2 span p {
+    POSITION: relative;
+    FLOAT: right;
+    WIDTH: 100%;
+    MARGIN-TOP: 0;
+    MARGIN-RIGHT: -20px;
+    MARGIN-BOTTOM: 0;
+}
+
+.level1 .icon {
+    BORDER-STYLE: none;
+    POSITION: absolute;
+    FLOAT: left;
+    LEFT: 2px;
+    WIDTH: 30px;
+    HEIGHT: 30px;
+    TOP: 7px;
+    OVERFLOW: hidden;
+    BACKGROUND-REPEAT: no-repeat;
+    /* background-color: transparent;*/
+}
+
+.level1 .arrow {
+    BORDER-STYLE: none;
+    BACKGROUND-IMAGE: url('../images/image/stat01.png');
+    POSITION: absolute;
+    FLOAT: right;
+    WIDTH: 20px;
+    HEIGHT: 20px;
+    TOP: 19px;
+    LEFT: 80px;
+    OVERFLOW: hidden;
+    BACKGROUND-REPEAT: no-repeat;
+    /* background-color: transparent;*/
+}
+
+.level1 .arrowClose {
+    BACKGROUND-IMAGE: url('../images/image/stat01.png');
+    POSITION: absolute;
+    FLOAT: right;
+    WIDTH: 20px;
+    HEIGHT: 20px;
+    TOP: 22px;
+    LEFT: 80px;
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.level2 .arrow2 {
+    BACKGROUND-IMAGE: url('../image/UserPanel2/op.png');
+    POSITION: absolute;
+    FLOAT: right;
+    WIDTH: 20px;
+    HEIGHT: 18px;
+    TOP: 12px;
+    LEFT: 80px;
+    OVERFLOW: hidden;
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-COLOR: transparent;
+    
+}
+
+.level2 .arrowClose2 {
+    BACKGROUND-IMAGE: url('../image/UserPanel2/cl.png');
+    POSITION: absolute;
+    FLOAT: right;
+    WIDTH: 20px;
+    HEIGHT: 18px;
+    TOP: 12px;
+    LEFT: 12px;
+    BACKGROUND-REPEAT: no-repeat;
+    display: block;
+}
+
+.level2 .menuIcon {
+    POSITION: absolute;
+    TOP: 6px;
+    RIGHT: 2px;
+    WIDTH: 42px;
+    HEIGHT: 26px;
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+/*************************************************************************************************************************************************/
+.THeader {
+    BACKGROUND-POSITION: left top;
+    WIDTH: 100%;
+    HEIGHT: 121px;
+    BACKGROUND-IMAGE: url('../image/UserPanel/bgFill.gif');
+    BACKGROUND-REPEAT: repeat-x;
+    MIN-WIDTH: 1000px;
+}
+
+.Fillpart {
+    BACKGROUND-POSITION: right top;
+    WIDTH: 100%;
+    HEIGHT: 100%;
+    BACKGROUND-IMAGE: url('../image/UserPanel/rightBG.gif');
+    BACKGROUND-REPEAT: no-repeat;
+    POSITION: relative;
+}
+
+.Fillpart2 {
+    BACKGROUND-POSITION: right top;
+    WIDTH: 100%;
+    HEIGHT: 100%;
+    BACKGROUND-IMAGE: url('../image/UserPanel/rightBG2.png');
+    BACKGROUND-REPEAT: no-repeat;
+    POSITION: relative;
+}
+
+.LEFT_P {
+    WIDTH: 419px;
+    HEIGHT: 100%;
+    BACKGROUND-IMAGE: url('../image/UserPanel/leftBG.gif.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: left top;
+    FLOAT: left;
+    POSITION: relative;
+}
+
+.Creadit {
+    BACKGROUND-POSITION: right top;
+    WIDTH: 173px;
+    HEIGHT: 19px;
+    TOP: 19px;
+    RIGHT: 15px;
+    POSITION: absolute;
+    BACKGROUND-REPEAT: no-repeat;
+    LINE-HEIGHT: 19px;
+    COLOR: #000000;
+    TEXT-ALIGN: right;
+    PADDING-RIGHT: 10px;
+}
+
+.Welcome {
+    BACKGROUND-POSITION: right top;
+    WIDTH: 400px;
+    HEIGHT: 19px;
+    TOP: 19px;
+    RIGHT: 353px;
+    POSITION: absolute;
+    BACKGROUND-REPEAT: no-repeat;
+    LINE-HEIGHT: 19px;
+    COLOR: #FFFFFF;
+    TEXT-ALIGN: right;
+}
+
+.SMS {
+    HEIGHT: 53px;
+    WIDTH: 900px;
+    TOP: 50px;
+    RIGHT: 15px;
+    POSITION: absolute;
+    TEXT-ALIGN: right;
+}
+
+.RightLogo {
+    BACKGROUND-POSITION: center center;
+    HEIGHT: 120px;
+    WIDTH: 152px;
+    TEXT-ALIGN: right;
+    DISPLAY: block;
+    BACKGROUND-REPEAT: no-repeat;
+    FLOAT: right;
+    BACKGROUND-IMAGE: url('../image/UserPanel/logo.png');
+}
+
+.price {
+    COLOR: #FFFFCC;
+}
+
+.exitBtn {
+    background-image: url('../images/projectIcon/webFormBody/button/exit.png');
+    width: 56px;
+    height: 16px;
+    background-repeat: no-repeat;
+    border-style: none;
+    cursor: pointer;
+    font-family: tahoma;
+    line-height: 16px;
+    font-size: 7pt;
+    color: #FFFFFF;
+    background-color: transparent;
+}
+
+.exitBtn:Hover {
+    background-image: url('../images/projectIcon/webFormBody/button/exitH.png');
+    color: #FFFFFF;
+}
+
+.etebar {
+    COLOR: #FFFFFF;
+}
+
+.S1 {
+    WIDTH: 148px;
+    HEIGHT: 100%;
+    BACKGROUND-IMAGE: url('../image/UserPanel/S.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: right top;
+    COLOR: #CCCCCC;
+    FLOAT: right;
+    MARGIN-RIGHT: 10px;
+}
+
+.M {
+    WIDTH: 239px;
+    HEIGHT: 100%;
+    BACKGROUND-IMAGE: url('../image/UserPanel/M.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: left top;
+    FLOAT: right;
+    MARGIN-RIGHT: 10px;
+    POSITION: relative;
+    COLOR: #FFFFFF;
+}
+
+.M2 {
+    WIDTH: 239px;
+    HEIGHT: 100%;
+    BACKGROUND-IMAGE: url('../image/UserPanel/M2.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: left top;
+    FLOAT: right;
+    MARGIN-RIGHT: 10px;
+    POSITION: relative;
+    COLOR: #FFFFFF;
+}
+
+.cTime {
+    WIDTH: auto;
+    HEIGHT: 20px;
+    FLOAT: left;
+    LINE-HEIGHT: 28px;
+    TEXT-ALIGN: left;
+    COLOR: #FFFFFF;
+    PADDING-LEFT: 15px;
+}
+
+.cDate {
+    WIDTH: auto;
+    HEIGHT: 20px;
+    FLOAT: right;
+    LINE-HEIGHT: 28px;
+    TEXT-ALIGN: right;
+    COLOR: #FFFFFF;
+}
+
+.messageBX {
+    HEIGHT: 100px;
+    WIDTH: 370px;
+    BACKGROUND-IMAGE: url('../image/UserPanel/messageBG.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: right top;
+    POSITION: absolute;
+    TOP: 21px;
+    LEFT: 0px;
+    DISPLAY: none;
+    Z-INDEX: 15;
+}
+
+.datetimeBx {
+    width: 330px;
+    height: 34px;
+    position: absolute;
+    top: 89px;
+    left: 0px;
+    background-image: url('../image/UserPanel/datetimeBG.png');
+    background-repeat: no-repeat;
+    background-position: right top;
+}
+
+.ImgPanel {
+    HEIGHT: auto;
+    WIDTH: auto;
+    POSITION: absolute;
+    TOP: 21px;
+    LEFT: 0px;
+    DISPLAY: none;
+    Z-INDEX: 25;
+}
+
+.MBOX_Header {
+    HEIGHT: 20px;
+    LINE-HEIGHT: 16px;
+    BACKGROUND-IMAGE: url('../image/UserPanel/warning_16.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: left center;
+    PADDING-LEFT: 20px;
+    TEXT-ALIGN: right;
+    WIDTH: auto;
+    TOP: 7px;
+    LEFT: 10px;
+    POSITION: absolute;
+    COLOR: #000000;
+}
+
+.MBOX_Body {
+    TOP: 30px;
+    LEFT: 4px;
+    POSITION: absolute;
+    WIDTH: 273px;
+    HEIGHT: 60px;
+    TEXT-ALIGN: right;
+}
+
+.MBOX_Details {
+    TOP: 73px;
+    LEFT: 15px;
+    POSITION: absolute;
+    WIDTH: auto;
+    HEIGHT: auto;
+    TEXT-ALIGN: right;
+    COLOR: #FF3300;
+    CURSOR: pointer;
+}
+
+.AlertBox {
+    WIDTH: 652px;
+    HEIGHT: auto;
+    POSITION: fixed;
+    TOP: 50%;
+    Z-INDEX: 1000;
+    DISPLAY: none;
+    -MOZ-BORDER-RADIUS: 9px;
+}
+
+.BX_BD {
+    -MOZ-BORDER-RADIUS: 9px;
+    PADDING: 10px 13px 10px 13px;
+    BACKGROUND-POSITION: 15px 8px;
+    HEIGHT: auto;
+    BACKGROUND-COLOR: #FFFFFF;
+}
+
+.closeB {
+    BACKGROUND-IMAGE: url('../image/UserPanel/close22.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: center center;
+    WIDTH: 21px;
+    HEIGHT: 22px;
+    FLOAT: right;
+    MARGIN-TOP: 0px;
+    MARGIN-RIGHT: 0px;
+    CURSOR: pointer;
+}
+
+.closeB:Hover {
+    BACKGROUND-IMAGE: url('../image/UserPanel/closeH.png');
+}
+
+.fade {
+    BACKGROUND-IMAGE: url('../image/UserPanel/trans.png');
+    BACKGROUND-REPEAT: repeat;
+    POSITION: fixed;
+    TOP: 0px;
+    LEFT: 0px;
+    WIDTH: 100%;
+    HEIGHT: 100%;
+    Z-INDEX: 999;
+    DISPLAY: none;
+}
+
+.PrMessage {
+    HEIGHT: auto;
+    PADDING: 1px;
+    BORDER: 1px solid #C0C0C0;
+    BACKGROUND-COLOR: #EBEBEB;
+    MARGIN-BOTTOM: 3px;
+    -MOZ-BORDER-RADIUS: 5px;
+    CURSOR: pointer;
+    MARGIN-TOP: 3px;
+}
+
+.LNK {
+    TEXT-DECORATION: none;
+    COLOR: #CC3300;
+}
+
+.LeftLogo {
+    BACKGROUND-POSITION: left center;
+    HEIGHT: 65px;
+    WIDTH: 230px;
+    TEXT-ALIGN: right;
+    BACKGROUND-REPEAT: no-repeat;
+    POSITION: absolute;
+    TOP: 20px;
+    LEFT: 27px;
+    Z-INDEX: 10;
+}
+
+.helpEntry {
+    POSITION: absolute;
+    LEFT: 345px;
+    TOP: 19px;
+    WIDTH: 53px;
+    HEIGHT: 50px;
+}
+
+.Themes {
+    BACKGROUND-POSITION: left center;
+    HEIGHT: 21px;
+    WIDTH: 65px;
+    TEXT-ALIGN: right;
+    BACKGROUND-REPEAT: no-repeat;
+    POSITION: absolute;
+    TOP: 0px;
+    LEFT: 0px;
+    Z-INDEX: 10;
+    BACKGROUND-IMAGE: url('../image/UserPanel/thmSel.png');
+    COLOR: #000000;
+    PADDING-LEFT: 5px;
+    CURSOR: pointer;
+    LINE-HEIGHT: 16px;
+    PADDING-RIGHT: 25px;
+}
+
+.THMS {
+    PADDING: 2px;
+    WIDTH: 100px;
+    HEIGHT: 62px;
+    POSITION: absolute;
+    TOP: 17px;
+    LEFT: 10px;
+    BORDER: 1px ridge #666666;
+    Z-INDEX: 124;
+    BACKGROUND-COLOR: #FFFFFF;
+    DISPLAY: none;
+}
+
+.quickSend {
+    WIDTH: auto;
+    HEIGHT: 370px;
+    POSITION: relative;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/quickSend.png');
+    BACKGROUND-REPEAT: no-repeat;
+    BACKGROUND-POSITION: right top;
+}
+
+.ShowQuick {
+    BACKGROUND-IMAGE: none;
+    CURSOR: pointer;
+}
+
+.ShowQuick:Hover {
+    BACKGROUND-POSITION: right top;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/smsHover.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.tabComponent {
+    border-style: none;
+    background-position: left;
+    width: 127px;
+    height: 27px;
+    font-family: Tahoma;
+    font-size: 7pt;
+    position: relative;
+    float: right;
+    background-image: url('../images/projectIcon/webFormBody/designPics/tabButton_black.png');
+    background-repeat: no-repeat;
+    color: #FFFFFF;
+    text-align: center;
+    vertical-align: middle;
+    line-height: 22px;
+    margin-left: 1px;
+}
+
+.tabSelected {
+    WIDTH: 127px;
+    HEIGHT: 27px;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 7pt;
+    POSITION: relative;
+    FLOAT: right;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/designPics/tabButton_black_active.png');
+    BACKGROUND-REPEAT: no-repeat;
+    COLOR: #FFFFFF;
+    TEXT-ALIGN: center;
+    VERTICAL-ALIGN: middle;
+    LINE-HEIGHT: 22px;
+}
+
+.tabComponent:hover {
+    CURSOR: pointer;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/designPics/tabButton_black_active.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.tbClose {
+    BACKGROUND-POSITION: center center;
+    MARGIN-RIGHT: 5px;
+    DISPLAY: block;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/designPics/close_white.png');
+    BACKGROUND-REPEAT: no-repeat;
+    WIDTH: 9px;
+    HEIGHT: 27px;
+}
+
+.tbClose:hover {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/designPics/close_white.png');
+    BACKGROUND-REPEAT: no-repeat;
+}
+
+.tbRefresh {
+    background-image: url('../images/projectIcon/webFormBody/designPics/refresh2.png');
+    background-repeat: no-repeat;
+    width: 18px;
+    height: 27px;
+    background-position: center center;
+    z-index: 1000;
+    background-color: #B5B5B5;
+}
+
+.tbRefresh:hover {
+    background-image: url('../images/projectIcon/webFormBody/designPics/refresh.gif');
+    background-color: #F7F7F7;
+}
+
+.ls {
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/designPics/event.png');
+    DISPLAY: none;
+    BACKGROUND-REPEAT: no-repeat;
+    WIDTH: 263px;
+    HEIGHT: 40px;
+    BACKGROUND-POSITION: right center;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 7pt;
+    COLOR: #333333;
+    PADDING-RIGHT: 30px;
+    LINE-HEIGHT: 33px;
+    Z-INDEX: 20;
+}
+
+.iframeLoad {
+    z-index: 20;
+    top: 0px;
+    BACKGROUND-POSITION: center center;
+    position: absolute;
+    display: none ;
+    width: 100%;
+    height: 100%;
+    vertical-align: middle;
+    text-align: center;
+    font-size: 8pt;
+}
+
+.frmtxt {
+    display: inline-block
+}
+
+.rsc {
+    display: none;
+    cursor: pointer;
+    position: relative;
+    float: right;
+    height: 27px;
+    width: 20px;
+    background-image: url('../images/projectIcon/webFormBody/designPics/right.png');
+    background-repeat: no-repeat;
+    background-position: center center
+}
+
+.lsc {
+    display: none;
+    cursor: pointer;
+    position: relative;
+    float: right;
+    height: 27px;
+    width: 20px;
+    background-image: url('../images/projectIcon/webFormBody/designPics/left.png');
+    background-repeat: no-repeat;
+    background-position: center center
+}
+
+.unRC {
+    cursor: pointer;
+    display: block;
+    position: absolute;
+    top: 88px;
+    left: 0px;
+    background-image: url('../images/projectIcon/webFormBody/designPics/SingleSMS.png');
+    background-repeat: no-repeat;
+    width: 330px;
+    height: 34px;
+    background-position: right center;
+    font-family: Tahoma;
+    font-size: 7pt;
+    color: #333333;
+    line-height: 33px;
+    text-align: right;
+    padding-top: 0px;
+    background-position: left center;
+    z-index: 800;
+}
+
+.unRCBlack {
+    cursor: pointer;
+    display: block;
+    position: absolute;
+    top: 88px;
+    left: 0px;
+    background-image: url('../image/UserPanel/datetimeBG.png');
+    background-repeat: no-repeat;
+    width: 330px;
+    height: 34px;
+    background-position: right center;
+    font-family: Tahoma;
+    font-size: 7pt;
+    color: #333333;
+    line-height: 33px;
+    text-align: right;
+    padding-top: 0px;
+    background-position: left center;
+    z-index: 1000;
+}
+
+.unRCF {
+    CURSOR: pointer;
+    DISPLAY: none;
+    POSITION: absolute;
+    TOP: 80px;
+    LEFT: 0px;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/designPics/SingleSMS.png');
+    BACKGROUND-REPEAT: no-repeat;
+    WIDTH: 330px;
+    HEIGHT: 34px;
+    BACKGROUND-POSITION: right center;
+    FONT-FAMILY: Tahoma;
+    FONT-SIZE: 7pt;
+    COLOR: #333333;
+    PADDING-RIGHT: 50px;
+    LINE-HEIGHT: 33px;
+    TEXT-ALIGN: right;
+    PADDING-RIGHT: 35px;
+    PADDING-TOP: 9px;
+}
+
+.unRC .srtxt {
+    font-family: Tahoma;
+    font-size: 7pt;
+    color: #000000;
+}
+
+.Exit2 {
+    MARGIN: 0px;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/exit2.png');
+    BACKGROUND-REPEAT: no-repeat;
+    WIDTH: 20px;
+    HEIGHT: 20px;
+}
+
+.Home2 {
+    MARGIN: 0px;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/home2.png');
+    BACKGROUND-REPEAT: no-repeat;
+    WIDTH: 20px;
+    HEIGHT: 20px;
+}
+
+.Exit2:Hover {
+    MARGIN: 0px;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/exit2H.png');
+}
+
+.Home2:Hover {
+    MARGIN: 0px;
+    BACKGROUND-IMAGE: url('../images/projectIcon/webFormBody/home2H.png');
+}
+
+.CS1 {
+    color: #FFFFFF;
+}
+
+.CS2 {
+    color: #E0F4F8;
+}
+
+.webUserLoginNumber {
+    color: White;
+}
+
+.webUserLoginNum {
+    color: Yellow;
+}
+
+.welcomeToUser {
+    color: White;
+}
+
+#SwfStore_coradvisor_com_0 {
+    display: none
+}
+
+.ExitPanel {
+    position: fixed;
+    top: 0px;
+    right: 0px;
+    left: 0px;
+    bottom: 0px;
+    margin: auto;
+    z-index: 10000;
+    opacity: .9;
+    width: 100%;
+    height: 100%;
+    background-color: black
+}
+
+.ExitBox {
+    direction: rtl;
+    line-height: 40px;
+    padding: 5px;
+    z-index: 10001;
+    position: fixed;
+    width: 340px;
+    margin: auto;
+    height: 40px;
+    color: white;
+    background-color: transparent;
+    border-radius: 5px;
+    border-color: #4e4e4e;
+    border-width: 1px;
+    border-style: solid ;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+}
+
+.LockBox {
+    direction: rtl;
+    line-height: 40px;
+    padding: 5px;
+    z-index: 10001;
+    position: fixed;
+    width: 280px;
+    margin: auto;
+    height: 40px;
+    color: white;
+    background-color: transparent;
+    border-radius: 5px;
+    border-color: #4e4e4e;
+    border-width: 1px;
+    border-style: solid ;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+}
+
+.FrameShow {
+    height: 1230px;
+    width: 100%;
+    background-color: white
+}
+
+.FrameHolder {
+    width: 100%;
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.ExitBtnStyle {
+    border: 1px solid #3b3b3b;
+    background-color: #1d1d1d;
+    color: #999999;
+    text-decoration: none;
+    width: 59px;
+    text-align: center;
+    line-height: 22px;
+    border-radius: 2px;
+    display: inline-block
+}
+
+.ExitBtnStyle:hover {
+    background-color: #262626;
+}
+
+.menuContentEmail {
+    FONT-FAMILY: tahoma;
+    FONT-SIZE: 9px;
+    COLOR: #FFFFFF;
+    BACKGROUND-COLOR: #EAEAEA;
+}
+
+.menuContentEmail .level2 {
+    display: none
+}
+.arrow2{
+    position: absolute;
+ color: #fff;
+ font-size: 23px;
+ right:  0px;
+ margin: 15px;
+ cursor: pointer; 
+}

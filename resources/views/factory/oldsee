@@ -1,0 +1,248 @@
+@extends('panel.layout.layout')
+@section('main')
+    <div class="row page-titles">
+        <div class="col-md-5 align-self-center">
+            <h3 class="text-themecolor">پروفایل</h3>
+        </div>
+        <div class="col-md-7 align-self-center">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="">خانه</a></li>
+                <li class="breadcrumb-item active">پروفایل</li>
+            </ol>
+        </div>
+
+    </div>
+    <div class="row">
+        <div class="col-12">
+            @include('panel.layout.alert')
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-sm-12 col-md-4"></div>
+        <div class="col-sm-12 col-md-4">
+            <div class="card">
+                <div class="card-body">
+                    <h3 class="box-title m-b-20">شرکت {{$factory->name}}</h3>
+                    @if($role == "commerce1")
+                    <div>
+                        <div class='form-group'>
+                            <div class='col-xs-12'>
+                                <label>نام :</label>
+                                <input disabled class='form-control' type='text' placeholder='نام' name='fname' value='{{$manager->name}}'>
+                            </div>
+                        </div>
+                        <div class='form-group'>
+                            <div class='col-xs-12'>
+                                <label>نام خانوادگی :</label>
+                                <input disabled class='form-control' type='text' placeholder='نام خانوادگی' name='lname' value='{{$manager->family}}'>
+                            </div>
+                        </div>
+                        <div class='form-group'>
+                            <div class='col-xs-12'>
+                                <label>تلفن همراه :</label>
+                                <input disabled class='form-control' type='text' placeholder='موبایل' name='user_mobile' value='{{$manager->mobile}}'>
+                            </div>
+                        </div>
+                        <div class='form-group'>
+                            <div class='col-xs-12'>
+                                <label>کد ملی :</label>
+                                <input disabled class='form-control' type='text' placeholder='کد ملی' name='user_meli_code' value='{{$manager->meli_code}}'>
+                            </div>
+                        </div>
+                        <div class='form-group'>
+                            <div class='col-xs-12'>
+                                <label>تاریخ تولد :</label>
+                                <input disabled class='form-control' type='text' placeholder='تاریخ تولد' name='user_birth_date' value='{{$manager->birthday_date}}'>
+                            </div>
+                        </div>
+                        <div class='form-group'>
+                            <div class='col-xs-12'>
+                                <label>نام شرکت :</label>
+                                <input disabled class='form-control' type='text' placeholder='نام شرکت' name='factory_name' value='{{$facroey->name}}'>
+                            </div>
+                        </div>
+                        <div class='form-group'>
+                            <div class='col-xs-12'>
+                                <label>آدرس :</label>
+                                <input disabled class='form-control' type='text' name='address' placeholder='آدرس' value='{{$facroty->address}}'>
+                            </div>
+                        </div>
+                    </div>
+                        <div class='col-xs-12'>
+                            <label>پروانه استاندارد :</label>
+                            <a class="btn btn-primary" href="{{asset('/file/user/standard/'.$manager->standard_upload)}}" target="_blank">مشاهده</a>
+                        </div><br>
+                        <div class='col-xs-12'>
+                            <label>کارت بازرگانی :</label>
+                            <a class="btn btn-primary" href="{{asset('/file/user/'.$manager->cart_upload)}}" target="_blank">مشاهده</a>
+                        </div>
+                    @else
+                        <div>
+                            {{--<div class='form-group'>--}}
+                                {{--<div class='col-xs-12'>--}}
+                                    {{--<label>فی :</label>--}}
+                                    {{--<form method="post" action="/financial/fee">--}}
+                                        {{--<input type="hidden" name="factory_id" value="{{$factory->id}}">--}}
+                                        {{--@csrf--}}
+                                    {{--<input class='form-control' type='text' placeholder='فی' name='fee' value='{{$factory->fee}}'>--}}
+                                    {{--<button type="submit" style="width: 100%" class="btn btn-primary">تغییر</button>--}}
+                                    {{--</form>--}}
+                                {{--</div>--}}
+                            {{--</div>--}}
+                            <div class='form-group'>
+                                <div class='col-xs-12'>
+                                    <label>نام :</label>
+                                    <input disabled class='form-control' type='text' placeholder='نام' name='fname' value='{{$manager->name}}'>
+                                </div>
+                            </div>
+                            <div class='form-group'>
+                                <div class='col-xs-12'>
+                                    <label>نام خانوادگی :</label>
+                                    <input disabled class='form-control' type='text' placeholder='نام خانوادگی' name='lname' value='{{$manager->family}}'>
+                                </div>
+                            </div>
+                            <div class='form-group'>
+                                <div class='col-xs-12'>
+                                    <label>تلفن همراه :</label>
+                                    <input disabled class='form-control' type='text' placeholder='موبایل' name='user_mobile' value='{{$manager->mobile}}'>
+                                </div>
+                            </div>
+                            <div class='form-group'>
+                                <div class='col-xs-12'>
+                                    <label>کد ملی :</label>
+                                    <input disabled class='form-control' type='text' placeholder='کد ملی' name='user_meli_code' value='{{$manager->meli_code}}'>
+                                </div>
+                            </div>
+                            <div class='form-group'>
+                                <div class='col-xs-12'>
+                                    <label>تاریخ تولد :</label>
+                                    <input disabled class='form-control' type='text' placeholder='تاریخ تولد' name='user_birth_date' value='{{$manager->birthday_date}}'>
+                                </div>
+                            </div>
+                            <div class='form-group'>
+                                <div class='col-xs-12'>
+                                    <label>نام شرکت :</label>
+                                    <input disabled class='form-control' type='text' placeholder='نام شرکت' name='factory_name' value='{{$factory->name}}'>
+                                </div>
+                            </div>
+                            <div class='form-group '>
+                                <div class='col-xs-12'>
+                                    <label>تاریخ ثبت :</label>
+                                    <input disabled class='form-control' type='text' placeholder='تاریخ ثبت' name='save_date' value='{{$factory->save_date}}'>
+                                </div>
+                            </div>
+                            <div class='form-group '>
+                                <div class='col-xs-12'>
+                                    <label>شناسه ملی شرکت :</label>
+                                    <input disabled class='form-control' type='text' placeholder='شناسه ملی شرکت' name='meli_shenasnameh' value='{{$factory->meli_shenasnameh}}'>
+                                </div>
+                            </div>
+                            <div class='form-group '>
+                                <div class='col-xs-12'>
+                                    <label>کد اقتصادی :</label>
+                                    <input disabled class='form-control' type='text' placeholder='کد اقتصادی' name='eghtesadi_code' value='{{$factory->eghtesadi_code}}'>
+                                </div>
+                            </div>
+                            <div class='form-group '>
+                                <div class='col-xs-12'>
+                                    <label>کد پستی :</label>
+                                    <input disabled class='form-control' type='text' placeholder='کد پستی' name='post_code' value='{{$factory->post_code}}'>
+                                </div>
+                            </div>
+                            <div class='form-group'>
+                                <div class='col-xs-12'>
+                                    <label>آدرس :</label>
+                                    <input disabled class='form-control' type='text' name='address' placeholder='آدرس' value='{{$factory->address}}'>
+                                </div>
+                            </div>
+                            <div class='form-group '>
+                                <div class='col-xs-12'>
+                                    <label>تلفن شرکت :</label>
+                                    <input disabled class='form-control' type='text' name='phone_number' placeholder='تلفن شرکت' value='{{$factory->phone_number}}'>
+                                </div>
+                            </div>
+                            <div class="col-xs-4">
+                                <table style="width: 100%;" border="0">
+                                    @if(!empty($manager->standard_upload))
+                                    <tr>
+                                        <td>
+                                            <label>پروانه استاندارد :</label>
+                                        </td>
+                                        <td style="text-align: center">
+                                            <a class="btn btn-primary" href="{{asset('/file/user/standard/'.$manager->standard_upload)}}" target="_blank">مشاهده</a>
+                                        </td>
+                                    </tr>
+                                    @endif
+                                    @if(!empty($manager->cart_upload))
+                                    <tr>
+                                        <td>
+                                            <label>کارت بازگانی :</label>
+                                        </td>
+                                        <td style="text-align: center">
+                                            <a class="btn btn-primary" href="{{asset('/file/user/'.$manager->cart_upload)}}" target="_blank">مشاهده</a>
+                                        </td>
+                                    </tr>
+                                    @endif
+                                    @if(!empty($manager->exploitation_upload))
+                                    <tr>
+                                        <td>
+                                            <label>پروانه بهره برداری :</label>
+                                        </td>
+                                        <td style="text-align: center">
+                                            <a class="btn btn-primary" href="{{asset('/file/user/exploitation/'.$manager->exploitation_upload)}}" target="_blank">مشاهده</a>
+                                        </td>
+                                    </tr>
+                                    @endif
+                                    @if(!empty($manager->meli_card_upload))
+                                    <tr>
+                                        <td>
+                                            <label>کارت ملی مدیرعامل :</label>
+                                        </td>
+                                        <td style="text-align: center">
+                                            <a class="btn btn-primary" href="{{asset('/file/user/meli_card/'.$manager->meli_card_upload)}}" target="_blank">مشاهده</a>
+                                        </td>
+                                    </tr>
+                                    @endif
+                                    @if(!empty($manager->shenasnameh_upload))
+                                    <tr>
+                                        <td>
+                                            <label>شناسنامه مدیرعامل :</label>
+                                        </td>
+                                        <td style="text-align: center">
+                                            <a class="btn btn-primary" href="{{asset('/file/user/shenasnameh/'.$manager->shenasnameh_upload)}}" target="_blank">مشاهده</a>
+                                        </td>
+                                    </tr>
+                                    @endif
+                                    @if(!empty($manager->ad_establish_upload))
+                                    <tr>
+                                        <td>
+                                            <label>آگهی تاسیس :</label>
+                                        </td>
+                                        <td style="text-align: center">
+                                            <a class="btn btn-primary" href="{{asset('/file/user/establish/'.$manager->ad_establish_upload)}}" target="_blank">مشاهده</a>
+                                        </td>
+                                    </tr>
+                                    @endif
+
+                                </table>
+                            </div>
+                            @if($manager->ad_change_upload != null)
+                            <div class='col-xs-4'>
+                                <label>آگهی آخرین تغییرات شرکت :</label>
+                                <a class="btn btn-primary" href="{{asset('/file/user/change/'.$manager->ad_change_upload)}}" target="_blank">مشاهده</a>
+                            </div><br>
+                            @endif
+                            @if($manager->header_upload != null)
+                            <div class='col-xs-4'>
+                                <label>سربرگ شرکت :</label>
+                                <a class="btn btn-primary" href="{{asset('/file/user/header/'.$manager->header_upload)}}" target="_blank">مشاهده</a>
+                            </div><br>
+                            @endif
+                        </div>
+                    @endif
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-12 col-md-4"></div>
+    </div>
+@endsection

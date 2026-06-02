@@ -1,0 +1,20 @@
+[28-Aug-2025 08:12:32 Asia/Tehran] PHP Fatal error:  Uncaught Error: Call to undefined method Illuminate\Contracts\Events\Dispatcher::capture() in /home/roycecer/new.hamyartarkhis.com/index.php:52
+Stack trace:
+#0 {main}
+  thrown in /home/roycecer/new.hamyartarkhis.com/index.php on line 52
+[28-Aug-2025 08:12:33 Asia/Tehran] PHP Fatal error:  Uncaught Error: Call to undefined method Illuminate\Contracts\Events\Dispatcher::capture() in /home/roycecer/new.hamyartarkhis.com/index.php:52
+Stack trace:
+#0 {main}
+  thrown in /home/roycecer/new.hamyartarkhis.com/index.php on line 52
+[28-Aug-2025 08:12:35 Asia/Tehran] PHP Fatal error:  Uncaught Error: Call to undefined method Illuminate\Contracts\Events\Dispatcher::capture() in /home/roycecer/new.hamyartarkhis.com/index.php:52
+Stack trace:
+#0 {main}
+  thrown in /home/roycecer/new.hamyartarkhis.com/index.php on line 52
+[28-Aug-2025 08:12:55 Asia/Tehran] PHP Fatal error:  Uncaught Error: Call to undefined method Illuminate\Contracts\Events\Dispatcher::capture() in /home/roycecer/new.hamyartarkhis.com/index.php:52
+Stack trace:
+#0 {main}
+  thrown in /home/roycecer/new.hamyartarkhis.com/index.php on line 52
+[28-Aug-2025 08:13:05 Asia/Tehran] PHP Fatal error:  Uncaught Error: Call to undefined method Illuminate\Contracts\Events\Dispatcher::capture() in /home/roycecer/new.hamyartarkhis.com/index.php:52
+Stack trace:
+#0 {main}
+  thrown in /home/roycecer/new.hamyartarkhis.com/index.php on line 52
